@@ -7,4 +7,15 @@ python -m venv myenv
 `
 myenv\Scripts\Activate.ps1
 `
+`
+pip install scikit-learn pandas joblib fastapi uvicorn`
+`
+python explore.py
+`
+
+### DataSet
+![alt text](image.png)
+
+
+# ---------------------------------------------------
 
