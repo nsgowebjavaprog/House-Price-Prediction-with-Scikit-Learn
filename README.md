@@ -16,7 +16,17 @@ python explore.py
 ### DataSet
 ![alt text](image.png)
 
+### Result:
+![alt text](image-1.png)
 
 # ---------------------------------------------------
 
-add
+run final: 
+`
+uvicorn main:app --reload
+`
+
+### File-Uploading
+
+![alt text](image-2.png)
+
